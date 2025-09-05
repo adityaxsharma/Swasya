@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Swasya – Fresh & Healthy Food</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+  
+    menuToggle.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+  
+
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">Swasya</div>
+      
+      <!-- Hamburger Icon -->
+      <div class="menu-toggle" id="menu-toggle">
+        ☰
+      </div>
+  
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+  
+      <a href="#order" class="order-btn">Order Now</a>
+    </nav>
+  </header>
+  
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <h1>Welcome to <span>Swasya</span></h1>
+      <p>Fresh, Home-Prepared & Healthy Food Delivered to You.</p>
+      <a href="#menu" class="btn">Explore Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu" class="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="photos/1.jpg" alt="Indian Meal">
+        <h3>Indian Thali</h3>
+        <p>A complete balanced meal with seasonal vegetables, dal, chapati, rice & salad.</p>
+      </div>
+      <div class="menu-item">
+        <img src="photos/2.jpg" alt="Healthy Bowl">
+        <h3>Healthy Bowls</h3>
+        <p>Wholesome grain bowls packed with nutrition and flavor.</p>
+      </div>
+      <div class="menu-item">
+        <img src="photos/3.jpg" alt="Tiffin Service">
+        <h3>Daily Tiffin</h3>
+        <p>Fresh home-cooked meals delivered to your doorstep daily.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Us -->
+  <section id="about" class="about">
+    <h2>About Swasya</h2>
+    <p>
+      At Swasya, we believe food is not just about taste, but about health and happiness.
+      Our mission is to serve **fresh, hygienic, and home-prepared meals** that make you feel at home,
+      whether at work or with family. We offer cloud kitchen and restaurant experiences with
+      an emphasis on quality, tradition, and well-being.
+    </p>
+    <p class="highlight">✨ Special Orders are Highly Welcomed ✨</p>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="gallery">
+    <h2>Gallery</h2>
+    <div class="gallery-grid">
+      <img src="photos/4.jpg" alt="Dish 1">
+      <img src="photos/5.jpg" alt="Dish 2">
+      <img src="photos/6.jpg" alt="Dish 3">
+      <img src="photos/7.jpg" alt="Restaurant">
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="contact">
+  <h2>Contact Us</h2>
+  <p>We’d love to hear from you. Reach out for orders, feedback, or special requests!</p>
+  <div class="contact-info">
+    <p><strong>📍 Address:</strong> Mansarovar Jaipur - 302020</p>
+    <p><strong>📞 Phone:</strong> +91-9753799170</p>
+    <p><strong>📧 Email:</strong> Swasya@gmail.com</p>
+  </div>
+
+  <!-- Google Form Embed -->
+  <div class="form-wrapper">
+    <h3>Send us a Message</h3>
+    <iframe 
+      src="https://docs.google.com/forms/d/e/1FAIpQLSctJXVhDT3DtTatIewyGFstr_HiTxYAyNlV8TJDR4qJxTvZBQ/viewform?embedded=true" 
+      width="100%" 
+      height="700" 
+      frameborder="0" 
+      marginheight="0" 
+      marginwidth="0">
+      Loading…
+    </iframe>
+  </div>
+</section>
+
+  
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Swasya. All Rights Reserved. | Designed with ❤️</p>
+  </footer>
+</body>
+</html>
